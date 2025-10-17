@@ -1,0 +1,40 @@
+# Python 가상환경
+venv/
+ENV/
+env/
+.venv/
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+chroma/
+# 환경 변수 파일
+.env
+
+# Jupyter Notebook 체크포인트
+.ipynb_checkpoints/
+
+# Python 캐시 파일
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 운영체제별 불필요 파일
+.DS_Store
+Thumbs.db
+
+# VS Code 설정
+.vscode/
+
+# 문서 편집기 임시파일
+*.tmp
+*.log
+
+# Word 문서 (원하면 제외하지 않아도 됨)
+# *.docx
+
+# 데이터베이스, 캐시 등
+*.sqlite3
+*.db
